@@ -1,4 +1,4 @@
-# consider this
+# consider this for time complexity
 
 # program A
 def get_first(numbers):
@@ -22,3 +22,6 @@ def print_pairs(numbers):
 # 1,000	          1           	1,000	1,000,000
 # 10,000.         1       	10,000	    100,000,000
 # Complexity	  O(1). 	O(n)	    O(n²)
+
+# hen it is time complexity it is all abt compitational work growth as the size increase!
+# coputational work is number of operation to complete a task

@@ -1,10 +1,13 @@
+### EXAMPLE FOR SINGLTON (CREATIONAL)
+# one class created only once keza esun degmo degmo metekem new
+
+
 class FakeDatabase:
     _instance = None
 
     def __new__(cls):
         if cls._instance is None:
             cls._instance = super().__new__(cls)
-            cls._instance.users =  []
         return cls._instance
 
     def add_user(self,name):
