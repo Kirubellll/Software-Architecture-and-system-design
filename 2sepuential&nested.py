@@ -1,4 +1,4 @@
-def sequential_example(arr):
+def sequential_example(arr):  # when we talk abt arry python has 1, dynamic arrys(pythonList) 2, static arry (Tuple)
     n = len(arr)
     total = 0
 
